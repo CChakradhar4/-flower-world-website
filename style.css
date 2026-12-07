@@ -376,13 +376,15 @@ a {
     outline: none;
 }
 
-#contactForm input:focus, #contactForm textarea:focus {     border-color: var(--rose); }  #contactForm textarea {     resize: vertical;     text-align: left;     text-indent: 0;     padding: 13px 15px; }  #contactForm .main-button {     align-self: flex-start;     margin-top: 8px; }  .form-message {     color: #55765b;     font-size: 14px; }     border-color: var(--rose); }  #contactForm textarea {     resize: vertical;     text-align: left;     text-indent: 0;     padding: 13px 15px; }  #contactForm .main-button {     align-self: flex-start;     margin-top: 8px; }  .form-message {     color: #55765b;     font-size: 14px; }     border-color: var(--rose); }  #contactForm textarea {     resize: vertical;     text-align: left;     text-indent: 0;     padding: 13px 15px; }  #contactForm .main-button {     align-self: flex-start;     margin-top: 8px; }  .form-message {     color: #55765b;     font-size: 14px; }
+#contactForm input:focus,
 #contactForm textarea:focus {
     border-color: var(--rose);
 }
 
 #contactForm textarea {
     resize: vertical;
+    text-align: left;
+    text-indent: 0;
 }
 
 #contactForm .main-button {
